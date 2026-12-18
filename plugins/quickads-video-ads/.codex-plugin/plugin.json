@@ -1,0 +1,25 @@
+{
+  "name": "quickads-video-ads",
+  "version": "0.1.0",
+  "description": "AI video ads and UGC-style video ads for AI agents: trending hooks for your category, video templates, storyboards from your script and finished videos. Connects the QuickAds MCP server (making videos uses video credits).",
+  "author": { "name": "QuickAds", "email": "support@quickads.ai", "url": "https://www.quickads.ai" },
+  "homepage": "https://www.quickads.ai/mcp",
+  "repository": "https://github.com/quickads-ai/quickads-video-ads",
+  "keywords": ["ugc video ads", "ai video ads", "ad hooks", "storyboard", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "QuickAds Video Ads",
+    "shortDescription": "Hooks, storyboards and video ads",
+    "developerName": "QuickAds",
+    "category": "Productivity",
+    "websiteURL": "https://www.quickads.ai/mcp",
+    "privacyPolicyURL": "https://www.quickads.ai/privacy-policy",
+    "termsOfServiceURL": "https://www.quickads.ai/terms-of-use",
+    "defaultPrompt": [
+      "Give me 5 video ad hooks for a skincare serum",
+      "Make a 15-second UGC-style video ad for this product page: <URL>",
+      "Turn this script into a storyboard and a video ad"
+    ]
+  }
+}

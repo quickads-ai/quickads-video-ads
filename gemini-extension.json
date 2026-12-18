@@ -1,0 +1,11 @@
+{
+  "name": "quickads-video-ads",
+  "version": "1.0.0",
+  "description": "UGC-style and AI video ads in Gemini CLI with QuickAds: trending hooks for your category, video templates, storyboards and finished videos.",
+  "mcpServers": {
+    "quickads": {
+      "httpUrl": "https://api.brandbooster.ai/mcp-quickads",
+      "timeout": 120000
+    }
+  }
+}

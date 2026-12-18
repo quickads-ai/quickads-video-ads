@@ -1,0 +1,14 @@
+{
+  "name": "quickads-video-ads",
+  "description": "QuickAds video ad skills that run on the QuickAds MCP server.",
+  "owner": { "name": "QuickAds", "email": "support@quickads.ai", "url": "https://www.quickads.ai" },
+  "plugins": [
+    {
+      "name": "quickads-video-ads",
+      "source": "./plugins/quickads-video-ads",
+      "description": "Connects the QuickAds MCP server and adds skills for video ad hooks, UGC-style video ads from templates, and video ads from your own script.",
+      "category": "marketing",
+      "tags": ["ugc video ads", "ai video ads", "ad hooks", "mcp"]
+    }
+  ]
+}

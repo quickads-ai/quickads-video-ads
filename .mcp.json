@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quickads": {
+      "type": "http",
+      "url": "https://api.brandbooster.ai/mcp-quickads"
+    }
+  }
+}

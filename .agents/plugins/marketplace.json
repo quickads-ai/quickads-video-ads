@@ -1,0 +1,12 @@
+{
+  "name": "quickads-video-ads",
+  "interface": { "displayName": "QuickAds Video Ads" },
+  "plugins": [
+    {
+      "name": "quickads-video-ads",
+      "source": { "source": "local", "path": "./plugins/quickads-video-ads" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

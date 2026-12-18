@@ -1,0 +1,10 @@
+{
+  "name": "quickads-video-ads",
+  "displayName": "QuickAds Video Ads",
+  "version": "0.1.0",
+  "description": "AI video ads and UGC-style video ads for AI agents: trending hooks for your category, video templates, storyboards from your script and finished videos. Connects the QuickAds MCP server (making videos uses video credits).",
+  "author": { "name": "QuickAds", "email": "support@quickads.ai", "url": "https://www.quickads.ai" },
+  "homepage": "https://www.quickads.ai/mcp",
+  "repository": "https://github.com/quickads-ai/quickads-video-ads",
+  "keywords": ["ugc video ads", "ai video ads", "video ad generator", "ad hooks", "hook generator", "tiktok ads", "reels ads", "storyboard", "mcp"]
+}
